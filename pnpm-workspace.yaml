@@ -1,6 +1,31 @@
 packages:
   - 'api'
 
+allowBuilds:
+  esbuild: true
+  sharp: true
+  workerd: true
+
 ignoredBuiltDependencies:
   - sharp
   - unrs-resolver
+onlyBuiltDependencies:
+  - esbuild
+  - sharp
+  - workerd
+overrides:
+  '@tootallnate/once': ^3.0.1
+  ajv: ^8.20.0
+  cookie: ^1.1.1
+  defu: ^6.1.7
+  esbuild: ^0.28.1
+  hono: ^4.12.25
+  minimatch: ^10.2.5
+  path-to-regexp: ^8.4.2
+  postcss: ^8.5.15
+  smol-toml: ^1.6.1
+  srvx: ^0.11.16
+  tar: ^7.5.16
+  undici: ^8.4.1
+  vite: 7.3.5
+  ws: ^8.21.0
