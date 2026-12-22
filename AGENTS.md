@@ -46,7 +46,7 @@ When ending a work session:
 TaskFolio includes a local personal risk profiler. You can run it interactively in the terminal (`cd scripts && python3 -m profiler`) or drive it conversationally via chat as described below.
 
 ### Data
-- Dataset: `public/data/pipeline/output/tasks_cache.json` (6,690 tasks, 361 occupations)
+- Dataset: `public/data/pipeline/output/tasks_cache.json` (6,616 tasks, 361 occupations)
 - Each task: `id`, `description`, `automation_pct`, `augmentation_pct`, `timeframe`, `occupation_title`, `anzsco_code`
 - Occupations use ANZSCO codes (Australian) with O*NET crosswalk
 

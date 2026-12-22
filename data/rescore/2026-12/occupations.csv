@@ -1,0 +1,362 @@
+anzsco_code,occupation_title,tasks,task_fit,task_list,task_source,old_exposure,auto,aug,exposure
+1111,Chief Executives and Managing Directors,18,ok,kept,existing,0.661,0.117,0.386,0.503
+1112,General Managers,15,ok,replaced,onet,1.0,0.190,0.410,0.600
+1113,Legislators,29,ok,kept,existing,1.0,0.110,0.303,0.414
+1211,Aquaculture Farmers,19,close_match,kept,existing,1.0,0.187,0.255,0.442
+1212,Crop Farmers,15,ok,kept,existing,0.823,0.223,0.303,0.527
+1213,Livestock Farmers,16,ok,kept,existing,0.778,0.191,0.244,0.434
+1214,Mixed Crop and Livestock Farmers,15,ok,kept,existing,0.843,0.183,0.337,0.520
+1311,"Advertising, Public Relations and Sales Manager",17,ok,kept,existing,0.747,0.232,0.435,0.668
+1312,Sales and Marketing Managers,20,ok,kept,existing,1.0,0.215,0.443,0.657
+1321,Corporate Services Managers,17,ok,replaced,onet,1.0,0.171,0.350,0.521
+1322,Finance Managers,20,ok,replaced,onet,1,0.270,0.410,0.680
+1323,Human Resource Managers,26,ok,kept,existing,1.0,0.227,0.406,0.633
+1324,Policy and Planning Managers,16,ok,kept,existing,0.812,0.191,0.481,0.672
+1325,Research and Development Managers,19,close_match,replaced,onet,1.0,0.153,0.447,0.600
+1331,Construction Managers,25,ok,kept,existing,1.0,0.190,0.376,0.566
+1332,Engineering Managers,19,ok,replaced,onet,1.0,0.161,0.453,0.613
+1333,"Importers, Exporters and Wholesalers",16,ok,kept,existing,0.762,0.287,0.356,0.644
+1334,Manufacturers,24,close_match,kept,existing,1.0,0.204,0.406,0.610
+1335,Production Managers,20,ok,replaced,onet,1,0.247,0.375,0.623
+1336,"Supply, Distribution and Procurement Managers",19,ok,kept,existing,0.832,0.329,0.397,0.726
+1341,Child Care Centre Managers,17,ok,kept,existing,0.671,0.232,0.344,0.576
+1342,Health and Welfare Services Managers,18,ok,kept,existing,0.758,0.228,0.375,0.603
+1343,School Principals,15,ok,kept,existing,0.763,0.147,0.327,0.473
+1344,Other Education Managers,20,ok,replaced,onet,1.0,0.172,0.398,0.570
+1351,ICT Managers,20,ok,replaced,onet,1.0,0.265,0.468,0.733
+1391,Commissioned Officers (Management),15,ok,replaced,generated,0.827,0.130,0.340,0.470
+1392,Senior Non-Commissioned Defence Force Officers,15,ok,replaced,generated,0.827,0.160,0.200,0.360
+1399,Other Specialist Managers,17,ok,kept,existing,0.759,0.165,0.403,0.568
+1411,Cafe and Restaurant Managers,19,ok,replaced,onet,1.0,0.239,0.284,0.524
+1412,Caravan Park and Camping Ground Managers,18,close_match,replaced,onet,0.827,0.353,0.281,0.633
+1413,Hotel and Motel Managers,17,ok,kept,existing,0.671,0.274,0.306,0.579
+1414,Licensed Club Managers,14,close_match,replaced,onet,1.0,0.229,0.257,0.486
+1419,Other Accommodation and Hospitality Managers,16,ok,kept,existing,0.809,0.284,0.300,0.584
+1421,Retail Managers,20,ok,replaced,onet,1.0,0.190,0.360,0.550
+1491,"Amusement, Fitness and Sports Centre Managers",31,ok,kept,existing,0.819,0.273,0.319,0.592
+1492,"Call, Contact Centre and Customer Service Managers",15,ok,kept,existing,0.847,0.340,0.403,0.743
+1493,Conference and Event Organisers,15,ok,kept,existing,0.82,0.260,0.360,0.620
+1494,Transport Services Managers,28,close_match,kept,existing,1.0,0.212,0.389,0.602
+1499,"Other Hospitality, Retail and Service Managers",17,ok,kept,existing,0.788,0.321,0.300,0.621
+2111,"Actors, Dancers and Other Entertainers",19,ok,kept,existing,0.332,0.063,0.174,0.237
+2112,Music Professionals,17,ok,kept,existing,0.671,0.218,0.297,0.515
+2113,Photographers,29,ok,kept,existing,1.0,0.198,0.188,0.386
+2114,Visual Arts and Crafts Professionals,16,ok,kept,existing,0.666,0.159,0.263,0.422
+2121,"Artistic Directors, Media Producers and Presenters",16,ok,kept,existing,0.725,0.169,0.362,0.531
+2122,"Authors, and Book and Script Editors",14,ok,replaced,onet,0.827,0.296,0.375,0.671
+2123,"Film, Television, Radio and Stage Directors",15,ok,kept,existing,0.587,0.097,0.313,0.410
+2124,Journalists and Other Writers,32,ok,kept,existing,0.838,0.333,0.383,0.716
+2211,Accountants,16,ok,kept,existing,1.0,0.225,0.463,0.688
+2212,"Auditors, Company Secretaries and Corporate Treasurers",15,ok,kept,existing,0.92,0.310,0.413,0.723
+2221,Financial Brokers,19,close_match,replaced,onet,1.0,0.529,0.300,0.829
+2222,Financial Dealers,20,ok,replaced,onet,1.0,0.388,0.388,0.775
+2223,Financial Investment Advisers and Managers,18,ok,kept,existing,0.864,0.269,0.394,0.664
+2231,Human Resource Professionals,24,ok,kept,existing,1.0,0.390,0.365,0.754
+2232,ICT Trainers,14,ok,replaced,onet,1.0,0.321,0.425,0.746
+2233,Training and Development Professionals,20,ok,kept,existing,1.0,0.295,0.422,0.718
+2241,"Actuaries, Mathematicians and Statisticians",17,close_match,kept,existing,0.824,0.300,0.497,0.797
+2242,"Archivists, Curators and Records Managers",16,ok,kept,existing,0.822,0.250,0.353,0.603
+2243,Economists,12,ok,kept,existing,1.0,0.192,0.508,0.700
+2244,Intelligence and Policy Analysts,18,close_match,kept,existing,1.0,0.261,0.403,0.664
+2245,Land Economists and Valuers,15,ok,kept,existing,0.887,0.287,0.400,0.687
+2246,Librarians,36,ok,kept,existing,1.0,0.253,0.321,0.574
+2247,Management and Organisation Analysts,18,ok,kept,existing,0.803,0.242,0.481,0.722
+2249,Other Information and Organisation Professionals,19,ok,kept,existing,0.892,0.424,0.389,0.813
+2251,Advertising and Marketing Professionals,18,ok,kept,existing,0.819,0.364,0.389,0.753
+2252,ICT Sales Professionals,31,ok,kept,existing,0.829,0.234,0.382,0.616
+2253,Public Relations Professionals,18,ok,kept,existing,1.0,0.258,0.411,0.669
+2254,Technical Sales Representatives,20,ok,replaced,onet,1.0,0.320,0.315,0.635
+2311,Air Transport Professionals,15,close_match,kept,existing,0.687,0.217,0.170,0.387
+2312,Marine Transport Professionals,17,ok,kept,existing,0.712,0.200,0.200,0.400
+2321,Architects and Landscape Architects,19,close_match,kept,existing,1.0,0.200,0.408,0.608
+2322,Surveyors and Spatial Scientists,18,ok,replaced,onet,1.0,0.317,0.436,0.753
+2323,"Fashion, Industrial and Jewellery Designers",16,ok,kept,existing,0.8,0.228,0.375,0.603
+2324,"Graphic and Web Designers, and Illustrators",20,ok,kept,existing,0.825,0.420,0.385,0.805
+2325,Interior Designers,11,ok,kept,existing,1.0,0.195,0.441,0.636
+2326,Urban and Regional Planners,19,ok,kept,existing,1.0,0.200,0.439,0.639
+2331,Chemical and Materials Engineers,20,close_match,kept,existing,1,0.168,0.408,0.575
+2332,Civil Engineering Professionals,17,ok,kept,existing,0.832,0.224,0.444,0.668
+2333,Electrical Engineers,22,ok,kept,existing,1.0,0.223,0.418,0.641
+2334,Electronics Engineers,20,ok,replaced,onet,1.0,0.200,0.440,0.640
+2335,"Industrial, Mechanical and Production Engineers",20,ok,replaced,onet,1,0.273,0.463,0.735
+2336,Mining Engineers,18,ok,replaced,onet,1.0,0.222,0.431,0.653
+2339,Other Engineering Professionals,31,ok,kept,existing,0.831,0.210,0.427,0.637
+2341,Agricultural and Forestry Scientists,16,ok,kept,existing,0.894,0.241,0.378,0.619
+2342,"Chemists, and Food and Wine Scientists",17,ok,kept,existing,0.865,0.215,0.382,0.597
+2343,Environmental Scientists,20,ok,replaced,onet,1.0,0.240,0.465,0.705
+2344,"Geologists, Geophysicists and Hydrogeologists",16,ok,kept,existing,0.822,0.237,0.381,0.619
+2345,Life Scientists,20,ok,replaced,onet,1,0.168,0.360,0.527
+2346,Medical Laboratory Scientists,15,ok,kept,existing,0.85,0.280,0.207,0.487
+2347,Veterinarians,23,ok,kept,existing,1.0,0.091,0.204,0.296
+2349,Other Natural and Physical Science Professionals,16,ok,kept,existing,0.812,0.222,0.384,0.606
+2411,Early Childhood (Pre-primary School) Teachers,17,ok,kept,existing,0.635,0.106,0.244,0.350
+2412,Primary School Teachers,17,ok,kept,existing,0.641,0.144,0.271,0.415
+2413,Middle School Teachers,20,ok,replaced,onet,0.827,0.182,0.280,0.463
+2414,Secondary School Teachers,17,ok,kept,existing,0.612,0.121,0.306,0.426
+2415,Special Education Teachers,36,close_match,kept,existing,1.0,0.106,0.215,0.321
+2421,University Lecturers and Tutors,18,ok,kept,existing,0.694,0.281,0.383,0.664
+2422,Vocational Education Teachers,20,ok,kept,existing,1.0,0.212,0.302,0.515
+2491,Education Advisers and Reviewers,15,ok,kept,existing,0.847,0.197,0.400,0.597
+2492,Private Tutors and Teachers,17,close_match,kept,existing,0.75,0.306,0.326,0.632
+2493,Teachers of English to Speakers of Other Languages,20,ok,replaced,onet,0.827,0.180,0.290,0.470
+2511,Nutrition Professionals,17,ok,kept,existing,0.806,0.282,0.391,0.674
+2512,Medical Imaging Professionals,15,ok,kept,existing,0.737,0.170,0.207,0.377
+2513,Occupational and Environmental Health Professionals,16,ok,kept,existing,0.769,0.169,0.359,0.528
+2514,Optometrists and Orthoptists,20,ok,replaced,onet,1,0.138,0.270,0.408
+2515,Pharmacists,19,ok,kept,existing,1.0,0.221,0.318,0.539
+2519,Other Health Diagnostic and Promotion Professionals,11,close_match,kept,existing,0.828,0.232,0.368,0.600
+2521,Chiropractors and Osteopaths,16,ok,kept,existing,0.725,0.191,0.272,0.462
+2522,Complementary Health Therapists,18,ok,replaced,onet,0.827,0.164,0.228,0.392
+2523,Dental Practitioners,20,ok,replaced,onet,1.0,0.107,0.180,0.287
+2524,Occupational Therapists,17,ok,kept,existing,1,0.103,0.309,0.412
+2525,Physiotherapists,24,ok,kept,existing,1.0,0.121,0.267,0.388
+2526,Podiatrists,11,ok,kept,existing,1,0.109,0.223,0.332
+2527,Audiologists and Speech Pathologists Therapists,31,ok,kept,existing,0.752,0.129,0.298,0.427
+2531,General Practitioners and Resident Medical Officers,18,ok,kept,existing,0.697,0.194,0.361,0.556
+2532,Anaesthetists,22,close_match,kept,existing,1,0.109,0.209,0.318
+2533,Specialist Physicians,16,ok,kept,existing,0.65,0.156,0.362,0.519
+2534,Psychiatrists,12,ok,kept,existing,1.0,0.142,0.350,0.492
+2535,Surgeons,13,close_match,kept,existing,1,0.138,0.265,0.404
+2539,Other Medical Practitioners,32,ok,kept,existing,0.759,0.161,0.358,0.519
+2541,Midwives,35,ok,kept,existing,1.0,0.160,0.259,0.419
+2542,Nurse Educators and Researchers,17,ok,kept,existing,0.782,0.232,0.415,0.647
+2543,Nurse Managers,18,ok,replaced,onet,1.0,0.164,0.344,0.508
+2544,Registered Nurses,27,ok,kept,existing,1,0.128,0.270,0.398
+2611,ICT Business and Systems Analysts,19,ok,kept,existing,0.887,0.387,0.442,0.829
+2612,Multimedia Specialists and Web Developers,18,ok,kept,existing,0.883,0.486,0.381,0.867
+2613,Software and Applications Programmers,18,ok,kept,existing,0.894,0.339,0.433,0.772
+2621,"Database and Systems Administrators, and ICT Security Specialists",17,ok,kept,existing,0.9,0.374,0.426,0.800
+2631,Computer Network Professionals,26,ok,kept,existing,1.0,0.469,0.296,0.765
+2632,ICT Support and Test Engineers,16,ok,kept,existing,0.875,0.419,0.388,0.806
+2633,Telecommunications Engineering Professionals,26,ok,kept,existing,1.0,0.312,0.356,0.667
+2711,Barristers,15,ok,replaced,generated,1,0.147,0.350,0.497
+2712,Judicial and Other Legal Professionals,15,ok,kept,existing,0.743,0.110,0.343,0.453
+2713,Solicitors,18,ok,kept,existing,0.689,0.267,0.411,0.678
+2721,Counsellors,16,ok,replaced,onet,1.0,0.166,0.284,0.450
+2722,Ministers of Religion,15,ok,kept,existing,0.387,0.060,0.230,0.290
+2723,Psychologists and Psychotherapists,18,ok,kept,existing,0.675,0.189,0.333,0.522
+2724,Social Professionals,19,ok,replaced,onet,0.569,0.187,0.363,0.550
+2725,Social Workers,15,ok,kept,existing,1,0.120,0.360,0.480
+2726,"Welfare, Recreation and Community Arts Workers",16,ok,kept,existing,0.616,0.159,0.303,0.463
+3111,Agricultural Technicians,26,ok,kept,existing,1.0,0.167,0.204,0.371
+3112,Medical Technicians,18,ok,replaced,onet,1.0,0.250,0.189,0.439
+3113,Primary Products Inspectors,16,ok,replaced,onet,0.723,0.181,0.241,0.422
+3114,Science Technicians,15,close_match,kept,existing,1.0,0.330,0.187,0.517
+3119,Other Science Technicians,15,close_match,kept,existing,1.0,0.330,0.187,0.517
+3121,"Architectural, Building and Surveying Technicians",17,ok,kept,existing,0.865,0.312,0.409,0.721
+3122,Civil Engineering Draftspersons and Technicians,13,ok,kept,existing,1.0,0.242,0.369,0.612
+3123,"Electrical Engineering Draftspersons, Technicians",24,ok,kept,existing,1.0,0.152,0.340,0.492
+3124,"Electronic Engineering Draftspersons, Technicians",19,ok,kept,existing,1.0,0.250,0.311,0.561
+3125,"Mechanical Engineering Draftspersons, Technicians",18,ok,kept,existing,1.0,0.253,0.350,0.603
+3126,Safety Inspectors,20,ok,replaced,onet,1,0.182,0.305,0.487
+3129,Other Building and Engineering Technicians,18,close_match,replaced,onet,1.0,0.186,0.283,0.469
+3131,ICT Support Technicians,20,ok,replaced,onet,1.0,0.477,0.315,0.792
+3132,Telecommunications Technical Specialists,26,close_match,kept,existing,1.0,0.312,0.356,0.667
+3211,Automotive Electricians,19,close_match,kept,existing,1,0.047,0.121,0.168
+3212,Motor Mechanics,12,close_match,kept,existing,1,0.017,0.042,0.058
+3221,"Metal Casting, Forging and Finishing Trades",18,ok,replaced,onet,0.723,0.114,0.039,0.153
+3222,Sheetmetal Trades Workers,23,ok,kept,existing,1,0.072,0.113,0.185
+3223,Structural Steel and Welding Trades Workers,17,ok,kept,existing,0.632,0.088,0.097,0.185
+3231,Aircraft Maintenance Engineers,16,ok,kept,existing,0.672,0.062,0.181,0.244
+3232,Metal Fitters and Machinists,16,ok,kept,existing,0.731,0.138,0.197,0.334
+3233,Precision Metal Trades Workers,21,ok,replaced,onet,1.0,0.117,0.098,0.214
+3234,Toolmakers and Engineering Patternmakers,20,ok,replaced,onet,0.723,0.147,0.142,0.290
+3241,Panelbeaters,16,ok,kept,existing,0.534,0.106,0.122,0.228
+3242,Vehicle Body Builders and Trimmers,15,ok,replaced,generated,0.723,0.117,0.130,0.247
+3243,Vehicle Painters,16,ok,kept,existing,0.528,0.056,0.062,0.119
+3311,Bricklayers and Stonemasons,14,ok,kept,existing,1,0.050,0.061,0.111
+3312,Carpenters and Joiners,16,ok,kept,existing,0.519,0.075,0.128,0.203
+3321,Floor Finishers,16,ok,kept,existing+generated,1,0.034,0.050,0.084
+3322,Painting Trades Workers,19,ok,replaced,onet,1.0,0.079,0.063,0.142
+3331,Glaziers,27,ok,kept,existing,1,0.046,0.067,0.113
+3332,Plasterers,17,ok,replaced,onet,1,0.053,0.053,0.106
+3333,Roof Tilers,22,close_match,kept,existing,1,0.030,0.034,0.064
+3334,Wall and Floor Tilers,31,ok,kept,existing,0.435,0.087,0.098,0.185
+3341,Plumbers,23,ok,kept,existing,1.0,0.163,0.150,0.313
+3411,Electricians,21,ok,kept,existing,1,0.079,0.143,0.221
+3421,Airconditioning and Refrigeration Mechanics,15,ok,kept,existing,0.64,0.100,0.190,0.290
+3422,Electrical Distribution Trades Workers,16,ok,kept,existing,0.503,0.075,0.150,0.225
+3423,Electronics Trades Workers,18,close_match,replaced,onet,1.0,0.139,0.208,0.347
+3424,Telecommunications Trades Workers,15,ok,kept,existing,0.613,0.150,0.200,0.350
+3511,Bakers and Pastrycooks,15,ok,kept,existing,0.55,0.137,0.110,0.247
+3512,Butchers and Smallgoods Makers,16,ok,kept,existing,0.553,0.156,0.103,0.259
+3513,Chefs,17,ok,kept,existing,0.676,0.197,0.250,0.447
+3514,Cooks,15,ok,kept,existing,0.593,0.123,0.107,0.230
+3611,Animal Attendants and Trainers,15,ok,kept,existing,0.5,0.063,0.093,0.157
+3612,Shearers,15,ok,replaced,generated,0.723,0.063,0.047,0.110
+3613,Veterinary Nurses,20,ok,replaced,onet,1.0,0.120,0.113,0.232
+3621,Florists,15,ok,replaced,onet,1,0.120,0.187,0.307
+3622,Gardeners,20,ok,replaced,onet,1.0,0.110,0.080,0.190
+3623,Greenkeepers,19,close_match,replaced,onet,1.0,0.089,0.058,0.147
+3624,Nurserypersons,19,ok,replaced,onet,0.723,0.168,0.174,0.342
+3911,Hairdressers,17,ok,kept,existing,0.618,0.159,0.150,0.309
+3921,Print Finishers and Screen Printers,20,ok,replaced,onet,0.723,0.258,0.103,0.360
+3922,Graphic Pre-press Trades Workers,15,ok,replaced,onet,0.723,0.433,0.247,0.680
+3923,Printers,20,ok,replaced,onet,1.0,0.352,0.163,0.515
+3931,Canvas and Leather Goods Makers,20,ok,replaced,onet,0.723,0.070,0.065,0.135
+3932,Clothing Trades Workers,20,ok,replaced,onet,0.723,0.253,0.207,0.460
+3933,Upholsterers,22,ok,kept,existing,1,0.091,0.095,0.186
+3941,Cabinetmakers,20,ok,replaced,onet,1,0.147,0.147,0.295
+3942,Wood Machinists and Other Wood Trades Workers,20,ok,replaced,onet,0.723,0.118,0.130,0.247
+3991,Boat Builders and Shipwrights,15,ok,replaced,generated,0.723,0.097,0.103,0.200
+3992,"Chemical, Gas, Petroleum and Power Plant Operators",16,ok,kept,existing,0.841,0.281,0.269,0.550
+3993,"Gallery, Library and Museum Technicians",20,ok,replaced,onet,0.723,0.240,0.268,0.508
+3994,Jewellers,40,ok,kept,existing,1.0,0.114,0.113,0.226
+3995,Performing Arts Technicians,15,close_match,kept,existing,0.56,0.080,0.187,0.267
+3996,Signwriters,15,ok,replaced,generated,0.723,0.177,0.173,0.350
+3999,Other Miscellaneous Technicians and Trades Workers,31,close_match,kept,existing,0.702,0.161,0.240,0.402
+4111,Ambulance Officers and Paramedics,15,ok,kept,existing,0.56,0.047,0.130,0.177
+4112,"Dental Hygienists, Technicians and Therapists",20,ok,replaced,onet,0.75,0.147,0.125,0.272
+4113,Diversional Therapists,10,ok,kept,existing,1.0,0.110,0.295,0.405
+4114,Enrolled and Mothercraft Nurses,31,ok,kept,existing,0.563,0.073,0.142,0.215
+4115,Indigenous Health Workers,20,ok,replaced,onet,0.75,0.138,0.290,0.427
+4116,Massage Therapists,13,ok,kept,existing,1.0,0.085,0.169,0.254
+4117,Welfare Support Workers,17,ok,kept,existing,0.571,0.106,0.306,0.412
+4211,Child Carers,26,ok,kept,existing,1.0,0.087,0.135,0.221
+4221,Education Aides,16,ok,kept,existing,0.525,0.084,0.212,0.297
+4231,Aged and Disabled Carers,17,ok,kept,existing,0.571,0.074,0.156,0.229
+4232,Dental Assistants,14,ok,kept,existing,1,0.164,0.175,0.339
+4233,Nursing Support and Personal Care Workers,17,ok,kept,existing,0.465,0.062,0.147,0.209
+4234,Special Care Workers,15,ok,replaced,generated,1.0,0.067,0.180,0.247
+4311,Bar Attendants and Baristas,16,ok,kept,existing,0.506,0.116,0.059,0.175
+4312,Cafe Workers,20,ok,replaced,onet,1.0,0.253,0.095,0.348
+4313,Gaming Workers,16,close_match,kept,existing,1.0,0.272,0.188,0.459
+4314,Hotel Service Managers,27,close_match,kept,existing,1.0,0.272,0.270,0.543
+4315,Waiters,16,ok,kept,existing,0.556,0.184,0.128,0.312
+4319,Other Hospitality Workers,20,ok,replaced,onet,0.75,0.182,0.080,0.263
+4411,Defence Force Members - Other Ranks,15,ok,kept,existing,0.467,0.063,0.147,0.210
+4412,Fire and Emergency Workers,31,ok,kept,existing,0.544,0.063,0.139,0.202
+4413,Police,17,ok,kept,existing,0.574,0.126,0.238,0.365
+4421,Prison Officers,20,ok,replaced,onet,1.0,0.103,0.182,0.285
+4422,Security Officers and Guards,17,ok,kept,existing,0.715,0.191,0.168,0.359
+4511,Beauty Therapists,20,ok,replaced,onet,1.0,0.075,0.085,0.160
+4512,Driving Instructors,15,ok,replaced,generated,0.75,0.147,0.140,0.287
+4513,Funeral Workers,18,ok,replaced,onet,1.0,0.086,0.119,0.206
+4514,"Gallery, Museum and Tour Guides",19,ok,replaced,onet,0.75,0.232,0.197,0.429
+4515,Personal Care Consultants,15,ok,replaced,generated,0.75,0.243,0.317,0.560
+4516,Tourism and Travel Advisers,31,ok,kept,existing,0.898,0.432,0.337,0.769
+4517,Travel Attendants,20,ok,replaced,onet,1,0.210,0.077,0.287
+4518,Other Personal Service Workers,16,ok,replaced,generated,1.0,0.128,0.147,0.275
+4521,Fitness Instructors,18,ok,replaced,onet,1,0.139,0.203,0.342
+4522,Outdoor Adventure Guides,15,ok,replaced,generated,0.75,0.160,0.173,0.333
+4523,"Sports Coaches, Instructors and Officials",17,ok,kept,existing,0.729,0.144,0.300,0.444
+4524,Sportspersons,9,ok,replaced,onet,1.0,0.022,0.128,0.150
+5111,"Contract, Program and Project Administrators",17,ok,kept,existing,0.876,0.394,0.435,0.829
+5121,Office Managers,20,ok,replaced,onet,1,0.242,0.383,0.625
+5122,Practice Managers,20,close_match,replaced,onet,1,0.402,0.315,0.718
+5211,Personal Assistants,20,ok,replaced,onet,1,0.480,0.318,0.798
+5212,Secretaries,13,close_match,kept,existing,1.0,0.481,0.300,0.781
+5311,General Clerks,20,ok,replaced,onet,1.0,0.485,0.245,0.730
+5321,Keyboard Operators,18,ok,replaced,onet,1,0.628,0.150,0.778
+5411,Call or Contact Centre Workers,15,ok,kept,existing,0.85,0.430,0.277,0.707
+5412,Information Officers,20,ok,replaced,onet,1.0,0.593,0.265,0.858
+5421,Receptionists,17,ok,kept,existing,0.753,0.488,0.185,0.674
+5511,Accounting Clerks,18,ok,replaced,onet,1,0.625,0.278,0.903
+5512,Bookkeepers,17,ok,kept,existing,0.918,0.618,0.282,0.900
+5513,Payroll Clerks,17,ok,kept,existing,0.9,0.550,0.321,0.871
+5514,Purchasing and Supply Logistics Clerks,18,ok,replaced,onet,0.88,0.511,0.278,0.789
+5521,Bank Workers,15,ok,kept,existing,0.86,0.360,0.277,0.637
+5522,Credit and Loans Officers,15,ok,kept,existing,0.89,0.440,0.383,0.823
+5523,"Insurance, Money Market and Statistical Clerks",15,ok,kept,existing,0.927,0.503,0.357,0.860
+5611,Betting Clerks,15,ok,replaced,generated,1,0.440,0.143,0.583
+5612,Couriers and Postal Deliverers,15,ok,kept,existing,0.593,0.110,0.107,0.217
+5613,Filing and Registry Clerks,30,ok,kept,existing,0.883,0.427,0.222,0.648
+5614,Mail Sorters,15,ok,kept,existing,0.713,0.337,0.070,0.407
+5615,Survey Interviewers,12,ok,replaced,onet,0.88,0.458,0.271,0.729
+5616,Switchboard Operators,19,ok,replaced,onet,1,0.589,0.174,0.763
+5619,Other Clerical and Office Support Workers,17,close_match,replaced,onet,0.88,0.374,0.235,0.609
+5911,Purchasing and Supply Logistics Clerks,16,ok,kept,existing,0.875,0.484,0.350,0.834
+5912,Transport and Despatch Clerks,15,ok,kept,existing,0.89,0.533,0.287,0.820
+5991,Conveyancers and Legal Executives,15,ok,kept,existing,0.82,0.403,0.390,0.793
+5992,Court and Legal Clerks,16,ok,replaced,onet,1.0,0.456,0.328,0.784
+5993,Debt Collectors,14,ok,replaced,onet,0.88,0.543,0.257,0.800
+5994,Human Resource Clerks,19,ok,replaced,onet,1.0,0.521,0.308,0.829
+5995,Inspectors and Regulatory Officers,16,ok,kept,existing,0.759,0.225,0.356,0.581
+5996,"Insurance Investigators, Loss Adjusters and Risk Surveyors",16,ok,kept,existing,0.841,0.316,0.394,0.709
+5997,Library Assistants,32,ok,kept,existing,1.0,0.350,0.180,0.530
+5999,Other Miscellaneous Clerical and Administrative Workers,31,close_match,kept,existing,0.844,0.469,0.258,0.727
+6111,"Auctioneers, and Stock and Station Agents",15,ok,replaced,generated,0.827,0.253,0.280,0.533
+6112,Insurance Agents,16,ok,kept,existing,1.0,0.359,0.384,0.744
+6113,Sales Representatives,18,ok,replaced,onet,1.0,0.394,0.300,0.694
+6121,Real Estate Sales Agents,27,ok,kept,existing,1.0,0.326,0.304,0.630
+6211,Sales Assistants (General),17,ok,kept,existing,0.729,0.235,0.150,0.385
+6212,ICT Sales Assistants,18,close_match,replaced,onet,1,0.275,0.181,0.456
+6213,Motor Vehicle and Vehicle Parts Salespersons,15,ok,kept,existing,0.757,0.300,0.310,0.610
+6214,Pharmacy Sales Assistants,15,ok,kept,existing,0.697,0.277,0.210,0.487
+6215,Retail Supervisors,20,ok,replaced,onet,1,0.258,0.310,0.568
+6216,Service Station Attendants,15,ok,kept,existing,0.62,0.250,0.090,0.340
+6217,Street Vendors and Related Salespersons,12,ok,replaced,onet,0.827,0.246,0.146,0.392
+6219,Other Sales Assistants and Salespersons,16,close_match,kept,existing,0.603,0.225,0.147,0.372
+6311,Checkout Operators and Office Cashiers,15,ok,kept,existing,0.713,0.247,0.157,0.403
+6391,Models and Sales Demonstrators,15,ok,kept,existing,0.457,0.123,0.157,0.280
+6392,Retail and Wool Buyers,19,ok,replaced,onet,0.827,0.324,0.366,0.689
+6393,Telemarketers,12,ok,kept,existing,1.0,0.667,0.217,0.883
+6394,Ticket Salespersons,15,close_match,replaced,onet,1.0,0.527,0.170,0.697
+6395,Visual Merchandisers,20,ok,replaced,onet,0.827,0.107,0.188,0.295
+6399,Other Sales Support Workers,20,ok,replaced,onet,0.827,0.370,0.172,0.542
+7111,"Clay, Concrete, Glass and Stone Processing Machine Operators",18,ok,replaced,onet,0.773,0.153,0.108,0.261
+7112,Industrial Spraypainters,20,ok,replaced,onet,1.0,0.090,0.043,0.133
+7113,Paper and Wood Processing Machine Operators,20,ok,replaced,onet,1.0,0.165,0.070,0.235
+7114,Photographic Developers and Printers,20,ok,replaced,onet,0.773,0.315,0.173,0.488
+7115,Plastics and Rubber Production Machine Operators,18,ok,replaced,onet,0.773,0.203,0.078,0.281
+7116,Sewing Machinists,20,ok,replaced,onet,1.0,0.133,0.058,0.190
+7117,Textile and Footwear Production Machine Operators,20,ok,replaced,onet,0.773,0.190,0.098,0.287
+7119,Other Machine Operators,12,close_match,replaced,onet,1,0.287,0.200,0.487
+7121,"Crane, Hoist and Lift Operators",11,ok,kept,existing,1,0.127,0.114,0.241
+7122,"Drillers, Miners and Shot Firers",16,ok,kept,existing,0.738,0.153,0.191,0.344
+7123,Engineering Production Workers,33,close_match,kept,existing,1.0,0.167,0.042,0.209
+7129,Other Stationary Plant Operators,20,ok,replaced,onet,1.0,0.250,0.160,0.410
+7211,"Agricultural, Forestry and Horticultural Plant Operators",15,ok,kept,existing,0.66,0.153,0.207,0.360
+7212,Earthmoving Plant Operators,20,ok,replaced,onet,1.0,0.130,0.145,0.275
+7213,Forklift Drivers,16,ok,kept,existing,0.7,0.191,0.109,0.300
+7219,Other Mobile Plant Operators,20,ok,replaced,onet,1.0,0.083,0.105,0.188
+7311,Automobile Drivers,11,close_match,kept,existing,0.358,0.155,0.155,0.309
+7312,Bus and Coach Drivers,15,ok,kept,existing,0.59,0.120,0.137,0.257
+7313,Train and Tram Drivers,30,ok,kept,existing,0.755,0.167,0.183,0.350
+7321,Delivery Drivers,16,ok,kept,existing,0.656,0.147,0.109,0.256
+7331,Truck Drivers,16,ok,kept,existing,0.656,0.191,0.156,0.347
+7411,Storepersons,16,ok,kept,existing,0.719,0.256,0.184,0.441
+8111,Car Detailers,16,ok,kept,existing,0.344,0.013,0.031,0.044
+8112,Commercial Cleaners,16,ok,replaced,onet,1,0.116,0.056,0.172
+8113,Domestic Cleaners,15,ok,kept,existing,0.313,0.070,0.023,0.093
+8114,Housekeepers,15,ok,kept,existing,0.55,0.107,0.087,0.193
+8115,Laundry Workers,20,ok,replaced,onet,1.0,0.073,0.045,0.118
+8116,Other Cleaners,15,close_match,kept,existing,0.52,0.097,0.053,0.150
+8211,Building and Plumbing Labourers,16,ok,kept,existing,0.512,0.009,0.025,0.034
+8212,Concreters,20,ok,replaced,onet,1,0.030,0.033,0.062
+8213,Fencers,19,ok,replaced,onet,1,0.037,0.047,0.084
+8214,Insulation and Home Improvement Installers,14,ok,kept,existing,0.523,0.093,0.104,0.196
+8215,Paving and Surfacing Labourers,20,ok,replaced,onet,0.577,0.060,0.090,0.150
+8216,Railway Track Workers,19,ok,replaced,onet,0.577,0.113,0.058,0.171
+8217,Structural Steel Construction Workers,15,ok,kept,existing,0.54,0.043,0.093,0.137
+8219,Other Construction and Mining Labourers,19,ok,replaced,onet,1,0.055,0.082,0.137
+8311,Food and Drink Factory Workers,15,ok,kept,existing,0.597,0.173,0.087,0.260
+8312,"Meat Boners and Slicers, and Slaughterers",16,ok,replaced,onet,0.577,0.097,0.025,0.122
+8313,"Meat, Poultry and Seafood Process Workers",15,ok,kept,existing,0.64,0.173,0.043,0.217
+8321,Packers,12,ok,replaced,onet,1.0,0.279,0.042,0.321
+8322,Product Assemblers,11,ok,kept,existing,1,0.173,0.177,0.350
+8391,Metal Engineering Process Workers,17,close_match,kept,existing,0.528,0.171,0.112,0.282
+8392,Plastics and Rubber Factory Workers,17,ok,replaced,onet,0.577,0.138,0.021,0.159
+8393,Product Quality Controllers,16,ok,kept,existing,0.844,0.284,0.219,0.503
+8394,Timber and Wood Process Workers,20,ok,replaced,onet,0.577,0.240,0.065,0.305
+8399,Other Factory Process Workers,16,close_match,kept,existing,0.675,0.234,0.103,0.338
+8411,Aquaculture Workers,16,close_match,kept,existing,1.0,0.181,0.238,0.419
+8412,Crop Farm Workers,30,ok,kept,existing,0.512,0.137,0.097,0.233
+8413,Forestry and Logging Workers,21,ok,kept,existing,1,0.055,0.090,0.145
+8414,Garden and Nursery Labourers,15,ok,kept,existing,0.477,0.113,0.080,0.193
+8415,Livestock Farm Workers,15,ok,kept,existing,0.503,0.093,0.097,0.190
+8416,Mixed Crop and Livestock Farm Workers,20,ok,replaced,onet,0.577,0.168,0.133,0.300
+8419,"Other Farm, Forestry and Garden Workers",15,close_match,kept,existing,0.457,0.097,0.053,0.150
+8511,Fast Food Cooks,15,ok,kept,existing,0.61,0.123,0.113,0.237
+8512,Food Trades Assistants,20,ok,replaced,onet,0.577,0.160,0.037,0.198
+8513,Kitchenhands,15,ok,kept,existing,0.38,0.103,0.027,0.130
+8911,Freight and Furniture Handlers,15,ok,kept,existing,0.48,0.130,0.087,0.217
+8912,Shelf Fillers,15,ok,kept,existing,0.63,0.157,0.090,0.247
+8991,Caretakers,18,ok,replaced,onet,0.577,0.069,0.094,0.164
+8992,Deck and Fishing Hands,17,ok,replaced,onet,0.577,0.165,0.121,0.285
+8993,Handypersons,14,ok,kept,existing,0.43,0.036,0.107,0.143
+8994,Motor Vehicle Parts and Accessories Fitters,15,ok,kept,existing,0.56,0.040,0.137,0.177
+8995,Printing Assistants and Table Workers,19,ok,replaced,onet,0.577,0.234,0.063,0.297
+8996,Recycling and Rubbish Collectors,20,ok,replaced,onet,0.577,0.195,0.102,0.297
+8997,Vending Machine Attendants,17,close_match,replaced,onet,0.577,0.271,0.147,0.418
+8999,Other Miscellaneous Labourers,15,close_match,kept,existing,0.6,0.100,0.063,0.163
