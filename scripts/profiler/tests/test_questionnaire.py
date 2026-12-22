@@ -42,7 +42,10 @@ def test_calculate_personalised_score():
 
 def test_score_differs_by_task_selection():
     """Different task selections should produce different scores."""
-    tasks = get_tasks_for_occupation("2613")
+    tasks = sorted(
+        get_tasks_for_occupation("2613"),
+        key=lambda t: t["automation_pct"] + t["augmentation_pct"],
+    )
     sel_a = {tasks[0]["id"]: {"does_task": True, "time_pct": 100}}
     sel_b = {tasks[-1]["id"]: {"does_task": True, "time_pct": 100}}
     score_a = calculate_personalised_score(build_profile("2613", sel_a))
