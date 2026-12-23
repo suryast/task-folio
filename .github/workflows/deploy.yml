@@ -1,0 +1,85 @@
+name: Deploy
+
+# Builds the site and uploads it to the Cloudflare Pages project "taskfolio-au".
+# A merge to main goes live. A manual run can upload a preview instead.
+# Needs two repository secrets: CLOUDFLARE_API_TOKEN (Cloudflare Pages: Edit
+# only) and CLOUDFLARE_ACCOUNT_ID. Until both exist, the upload is skipped.
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      target:
+        description: Where to deploy
+        type: choice
+        options: [preview, production]
+        default: preview
+
+permissions:
+  contents: read
+
+concurrency:
+  group: deploy
+  cancel-in-progress: false
+
+env:
+  CI: "true"
+  NEXT_TELEMETRY_DISABLED: "1"
+  ASTRO_TELEMETRY_DISABLED: "1"
+  WRANGLER_SEND_METRICS: "false"
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 22
+
+      - name: Install
+        run: |
+          npm install --global pnpm@10.28.0
+          pnpm install --frozen-lockfile
+
+      - name: Build
+        run: pnpm build
+
+      - name: Check the build
+        run: |
+          pages=$(find out/occupations -mindepth 2 -name index.html | wc -l)
+          echo "$pages occupation pages"
+          test "$pages" -ge 300
+          # Metadata falls back to this title when the API can't be reached.
+          if grep -rlq "<title>Occupation not found" out/occupations; then
+            echo "::error::Some occupations could not be read from the API."
+            exit 1
+          fi
+
+      # The token is only visible to this step, never to install or build scripts.
+      - name: Upload to Cloudflare Pages
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          TARGET: ${{ inputs.target || 'production' }}
+          REF_NAME: ${{ github.ref_name }}
+        run: |
+          if [ -z "$CLOUDFLARE_API_TOKEN" ] || [ -z "$CLOUDFLARE_ACCOUNT_ID" ]; then
+            echo "::notice::Upload skipped: add the CLOUDFLARE_API_TOKEN and CLOUDFLARE_ACCOUNT_ID secrets."
+            exit 0
+          fi
+          if [ "$TARGET" = production ] && [ "$REF_NAME" != main ]; then
+            echo "::error::Production deploys only run from main."
+            exit 1
+          fi
+          branch=preview
+          if [ "$TARGET" = production ]; then branch=main; fi
+          # Run outside the repository so wrangler doesn't pick up its wrangler.toml.
+          cd "$RUNNER_TEMP"
+          "$GITHUB_WORKSPACE/api/node_modules/.bin/wrangler" pages deploy "$GITHUB_WORKSPACE/out" \
+            --project-name=taskfolio-au --branch="$branch" --commit-hash="$GITHUB_SHA"
