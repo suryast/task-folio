@@ -9,7 +9,7 @@ overrides:
   ajv: ^8.20.0
   cookie: ^1.1.1
   defu: ^6.1.7
-  esbuild: ^0.28.1
+  esbuild: ^0.28.2
   form-data: ^4.0.6
   hono: ^4.13.26
   js-yaml: ^4.3.2
@@ -118,7 +118,7 @@ importers:
         specifier: ^0.39.0
         version: 0.39.0
       hono:
-        specifier: ^4.13.28
+        specifier: ^4.13.26
         version: 4.13.28
       zod:
         specifier: ^3.25.76
@@ -265,12 +265,12 @@ packages:
   '@esbuild-plugins/node-globals-polyfill@0.2.3':
     resolution: {integrity: sha512-r3MIryXDeXDOZh7ih1l/yE9ZLORCd5e8vWg02azWRGj5SPTuoh69A2AIyn0Z31V/kHBfZ4HgWJ+OK3GTTwLmnw==}
     peerDependencies:
-      esbuild: ^0.28.1
+      esbuild: ^0.28.2
 
   '@esbuild-plugins/node-modules-polyfill@0.2.2':
     resolution: {integrity: sha512-LXV7QsWJxRuMYvKbiznh+U1ilIop3g2TeKRzUxOG5X3YITc8JyyTa90BmLwqqv0YnX4v32CSlG+vsziZp9dMvA==}
     peerDependencies:
-      esbuild: ^0.28.1
+      esbuild: ^0.28.2
 
   '@esbuild/aix-ppc64@0.28.2':
     resolution: {integrity: sha512-XExcO+dvLKvVtNTibSTBej1NCAbaGhWn9Ww1ZPx80qsahhPFe/8jgWP0IchNe0F3HwkU7n8ejhH8bjonqht8mQ==}

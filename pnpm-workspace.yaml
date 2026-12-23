@@ -2,7 +2,7 @@ packages:
   - 'api'
 
 allowBuilds:
-  esbuild: true
+  esbuild: ^0.28.2
   sharp: true
   workerd: true
 
@@ -18,7 +18,7 @@ overrides:
   ajv: ^8.20.0
   cookie: ^1.1.1
   defu: ^6.1.7
-  esbuild: ^0.28.1
+  esbuild: ^0.28.2
   form-data: ^4.0.6
   hono: ^4.13.26
   js-yaml: ^4.3.2
